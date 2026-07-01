@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Projeto sobre UX e acessibilidade com foco em interfaces inclusivas e práticas de design acessível."
+    />
+    <title>UX e Acessibilidade</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+    <header class="hero">
+      <nav class="nav" aria-label="Navegação principal">
+        <a href="#principios">Princípios</a>
+        <a href="#checklist">Checklist</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <div class="hero-content" id="conteudo">
+        <p class="eyebrow">UX e acessibilidade</p>
+        <h1>Desenvolvendo interfaces inclusivas para todos</h1>
+        <p class="lead">
+          Uma boa experiência digital não é só intuitiva; ela também precisa ser
+          compreensível, navegável e acolhedora para pessoas com diferentes
+          necessidades.
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="#checklist">Ver checklist</a>
+          <button class="button secondary contrast-toggle" type="button" aria-pressed="false">
+            Ativar alto contraste
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="section" id="principios">
+        <div class="section-heading">
+          <p class="eyebrow">Por que isso importa</p>
+          <h2>Princípios que tornam a interface mais humana</h2>
+        </div>
+
+        <div class="cards">
+          <article class="card">
+            <h3>Perceptível</h3>
+            <p>Informações e componentes devem ser apresentados de forma clara e legível.</p>
+          </article>
+          <article class="card">
+            <h3>Operável</h3>
+            <p>Usuários devem conseguir navegar com teclado, toque e leitura assistiva.</p>
+          </article>
+          <article class="card">
+            <h3>Compreensível</h3>
+            <p>As interações precisam ser previsíveis e o conteúdo deve ser simples de entender.</p>
+          </article>
+          <article class="card">
+            <h3>Robusto</h3>
+            <p>O projeto deve funcionar bem em diferentes tecnologias e contextos de uso.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section alt-section" id="checklist">
+        <div class="section-heading">
+          <p class="eyebrow">Checklist</p>
+          <h2>Práticas essenciais de acessibilidade</h2>
+        </div>
+
+        <ul class="checklist">
+          <li>Use contraste adequado entre texto e fundo.</li>
+          <li>Adicione rótulos claros em formulários e botões.</li>
+          <li>Garanta navegação por teclado e foco visível.</li>
+          <li>Escreva textos diretos, objetivos e com estrutura lógica.</li>
+          <li>Teste com leitores de tela e usuários reais.</li>
+        </ul>
+      </section>
+
+      <section class="section" id="contato">
+        <div class="section-heading">
+          <p class="eyebrow">Contato</p>
+          <h2>Quer levar acessibilidade ao seu projeto?</h2>
+        </div>
+
+        <form class="contact-form" id="contact-form">
+          <label for="name">Nome</label>
+          <input id="name" name="name" type="text" required />
+
+          <label for="email">E-mail</label>
+          <input id="email" name="email" type="email" required />
+
+          <label for="message">Mensagem</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+
+          <button class="button primary" type="submit">Enviar</button>
+          <p class="form-status" id="form-status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Projeto desenvolvido com foco em inclusão, clareza e experiência digital acessível.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
